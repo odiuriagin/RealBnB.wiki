@@ -14,6 +14,13 @@
 | created_at     | datetime       | not null       |
 | updated_at     | datetime       | not null     |
 
+* index on email, unique: true
+* index on session_token, unique: true
+* booking_id references bookings
+* review_id references reviews
+* index on booking_id
+* index on review_id
+
 ### PROPERTIES
 
 | column name | data type | details |
@@ -30,6 +37,10 @@
 | created_at     | datetime       | not null       |
 | updated_at     | datetime       | not null     |
 
+* booking_id references bookings
+* review_id references reviews
+* index on booking_id
+* index on review_id
 *Not sure if I need a separate table for photos.
 
 ### REVIEWS
@@ -44,6 +55,11 @@
 | created_at     | datetime       | not null       |
 | updated_at     | datetime       | not null     |
 
+* property_id references properties
+* user_id references users
+* index on property_id
+* index on user_id
+
 
 ### BOOKINGS
 
@@ -57,3 +73,9 @@
 | num_people     | integer       | not null      |
 | created_at     | datetime       | not null       |
 | updated_at     | datetime       | not null     |
+
+* user_id references users
+* property_id references properties
+* index on user_id
+* index on property_id
+
