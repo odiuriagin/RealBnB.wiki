@@ -41,6 +41,7 @@
 * review_id references reviews
 * index on booking_id
 * index on review_id
+
 *Not sure if I need a separate table for photos.
 
 ### REVIEWS
