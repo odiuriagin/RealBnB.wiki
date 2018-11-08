@@ -1,6 +1,6 @@
 ## Database Schema
 
-### USERS
+### ```USERS```
 
 | column name | data type | details |
 | :---         |     :---:      | :--- |
@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### PROPERTIES
+### ```PROPERTIES```
 
 | column name | data type | details |
 | :---         |     :---:      | :--- |
@@ -36,7 +36,7 @@
 | updated_at     | datetime       | not null     |
 
 
-### REVIEWS
+### ```REVIEWS```
 
 | column name | data type | details |
 | :---         |     :---:      | :--- |
@@ -54,7 +54,7 @@
 * index on user_id
 
 
-### BOOKINGS
+### ```BOOKINGS```
 
 | column name | data type | details |
 | :---         |     :---:      | :--- |
@@ -72,7 +72,7 @@
 * index on user_id
 * index on property_id
 
-### PHOTOS
+### ```PHOTOS```
 
 | column name | data type | details |
 | :---         |     :---:      | :--- |
