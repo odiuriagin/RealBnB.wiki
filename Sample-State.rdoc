@@ -1,4 +1,5 @@
-{
+== Sample State
+{  
   entities: {
     properties: {
       1: {
@@ -7,27 +8,35 @@
         description: "Sunny two-bedroom apartment",
         host: "Bob Brown",
         price: 150,
-        wifi: true,
-        cableTv: true,
-        washer: true,
-        kitchen: true,
-        breakfast: false,
+        photoIds: [12, 13, 14, 15],
         bookingIds: [11, 25],
         reviewIds: [2, 5]
       },
       2: {
         id: 1,
         location: "New York, NY",
-        description: "Sunny two-bedroom apartment",
-        host: "Bob Brown",
-        price: 150,
-        wifi: true,
-        cableTv: true,
-        washer: true,
-        kitchen: true,
-        breakfast: false,
-        bookingIds: [11, 25],
-        reviewIds: [2, 5]
+        description: "Luxury apartment",
+        host: "Donald Rich",
+        price: 350,
+        photoIds: [16, 17, 18, 19],
+        bookingIds: [28, 34],
+        reviewIds: [1, 6, 8]
+      }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        author_id: 8,
+        property_id: 2
+        body: "Great apartment",
+        rating: 5
+      },
+      2: {
+        id: 2,
+        author_id: 2,
+        property_id: 1
+        body: "Perfect stay",
+        rating: 5
       }
     },
     users: {
@@ -53,8 +62,9 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect email/password combination"],
+    bookForm: ["Date cannot be blank"],
+    reviewForm: ["Please enter your review text"],
   },
   session: { currentUserId: 25 }
 }
