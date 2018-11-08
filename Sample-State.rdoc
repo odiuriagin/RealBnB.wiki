@@ -76,6 +76,21 @@
       }
     },
 
+    photos: {
+      5: {
+        id: 5,
+        property_id: 3,
+        photo_url: "http://somewebsite.com/222.jpg"
+        caption: "Kitchen"
+      },
+      6: {
+        id: 6,
+        property_id: 3,
+        photo_url: "http://somewebsite.com/223.jpg"
+        caption: "Balcony"
+      }
+    },
+
   },
   ui: {
     loading: true/false
