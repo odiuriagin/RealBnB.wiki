@@ -7,6 +7,7 @@
 | id   | integer     | not null, primary key     |
 | name     | string       | not null       |
 | email     | string       | not null, indexed, unique       |
+| image_url     | string       | not null      |
 | password_digest     | string       | not null      |
 | session_token     | string       | not null, indexed, unique       |
 | created_at     | datetime       | not null       |
@@ -24,6 +25,8 @@
 | description     | string       | not null      |
 | host    | string       | not null      |
 | price     | integer       | not null      |
+| longitude     | integer       | not null      |
+| latitude     | integer       | not null      |
 | wifi     | boolean       | not null, default: false      |
 | cable_tv     | boolean       | not null, default: false      |
 | washer     | boolean       | not null, default: false      |
