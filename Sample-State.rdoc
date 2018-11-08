@@ -75,7 +75,6 @@
         num_people: 1
       }
     },
-
     photos: {
       5: {
         id: 5,
@@ -90,7 +89,6 @@
         caption: "Balcony"
       }
     },
-
   },
   ui: {
     loading: true/false
