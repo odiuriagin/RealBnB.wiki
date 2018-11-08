@@ -48,14 +48,14 @@
     reviews: {
       1: {
         id: 1,
-        author_id: 8,
+        user_id: 8,
         property_id: 2
         body: "Great apartment",
         rating: 5
       },
       2: {
         id: 2,
-        author_id: 2,
+        user_id: 2,
         property_id: 1
         body: "Perfect stay",
         rating: 5
