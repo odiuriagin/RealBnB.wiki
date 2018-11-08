@@ -26,6 +26,8 @@
         description: "Sunny two-bedroom apartment",
         host: "Bob Brown",
         price: 150,
+        longitude: 70.3423,
+        latitude: 144.2212,
         photoIds: [12, 13, 14, 15],
         bookingIds: [11, 25],
         reviewIds: [2, 5]
@@ -36,6 +38,8 @@
         description: "Luxury apartment",
         host: "Donald Rich",
         price: 350,
+        longitude: 70.3423,
+        latitude: 144.2212,
         photoIds: [16, 17, 18, 19],
         bookingIds: [28, 34],
         reviewIds: [1, 6, 8]
