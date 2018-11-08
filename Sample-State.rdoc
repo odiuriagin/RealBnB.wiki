@@ -1,6 +1,24 @@
 == Sample State
 {  
   entities: {
+    users: {
+      11: {
+        id: 11,
+        name: "John",
+        email: "jsmith@gmail.com",
+        image_url: "http://somelink.com/123.img"
+        authoredReviews: [1, 3],
+        bookedProperties: [1]
+      },
+      25: {
+        id: 25,
+        name: "Steven",
+        email: "sjones@gmail.com",
+        image_url: "http://somelink.com/123.img"
+        authoredReviews: [1, 3, 8],
+        bookedProperties: [2, 5]
+      }
+    }
     properties: {
       1: {
         id: 1,
@@ -39,24 +57,25 @@
         rating: 5
       }
     },
-    users: {
-      11: {
-        id: 11,
-        name: "John",
-        email: "jsmith@gmail.com",
-        image_url: "http://somelink.com/123.img"
-        authoredReviews: [1, 3],
-        bookedProperties: [1],
+    bookings: {
+      1: {
+        id: 1,
+        property_id: 3,
+        user_id: 2
+        check_in: "Tue Mar 24 2019",
+        check_out: "Thu Mar 26 2019",
+        num_people: 2
       },
-      25: {
-        id: 25,
-        name: "Steven",
-        email: "sjones@gmail.com",
-        image_url: "http://somelink.com/123.img"
-        authoredReviews: [1, 3, 8],
-        bookedProperties: [2, 5]
+      2: {
+        id: 2,
+        property_id: 5,
+        user_id: 3,
+        check_in: "Wed Feb 20 2019",
+        check_out: "Sat Feb 23 2019",
+        num_people: 1
       }
-    }
+    },
+
   },
   ui: {
     loading: true/false
@@ -64,7 +83,7 @@
   errors: {
     login: ["Incorrect email/password combination"],
     bookForm: ["Date cannot be blank"],
-    reviewForm: ["Please enter your review text"],
+    reviewForm: ["Please enter your review text"]
   },
   session: { currentUserId: 25 }
 }
