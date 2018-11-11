@@ -21,8 +21,19 @@ The following routes, defined in App, will render components between NavBar and 
   * ```PropertiesIndex```
     * PropertiesIndexItem
 
+* **```/properties/new```** - List your property
+  * ```ListPropertyForm```
+    * PropertiesIndexItem
+
 * **```/properties/:propertyId```** - Property Show Page
   * ```PropertyShow```
+     * PhotosIndex
+     * Description
+     * BookingForm
+     * ReviewForm
+     * ReviewIndex
+         * ReviewIndexItem
+     * Map
 
 * **```/users/:userId/trips```** - User's trips
   * ```PropertiesIndex```
