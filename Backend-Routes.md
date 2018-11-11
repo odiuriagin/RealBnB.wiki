@@ -23,7 +23,7 @@ Backend Routes
 ### ```BOOKINGS```
    * ```GET /api/bookings``` - returns relevant bookings(filtered by user)
    * ```POST /api/properties/id/bookings``` - books a property
-   * ```PATCH /api/bookings/id``` - edits a booking
+   * ```PATCH /api/bookings/id/``` - edits a booking
    * ```DELETE /api/bookings/id``` - cancel a booking
 
 ### ```REVIEWS```
