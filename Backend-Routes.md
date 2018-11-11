@@ -13,3 +13,22 @@ Backend Routes
 ### ```SESSION```
    * ```POST /api/session``` - Log In
    * ```DELETE /api/session``` - Log Out
+
+### ```PROPERTIES```
+   * ```GET /api/properties``` - returns relevant properties(filtered by data/params)
+   * ```GET /api/properties/id``` - returns property
+   * ```POST /api/properties``` - creates a property
+   * ```PATCH /api/properties``` - edits a property
+
+### ```BOOKINGS```
+   * ```GET /api/bookings``` - returns relevant bookings(filtered by user)
+   * ```POST /api/properties/id/bookings``` - books a property
+   * ```PATCH /api/bookings/id``` - edits a booking
+   * ```DELETE /api/bookings/id``` - cancel a booking
+
+### ```REVIEWS```
+   * ```GET /api/reviews``` - returns relevant reviews(filtered by property)
+   * ```POST /api/properties/id/reviews``` - post a review for a property
+   * ```PATCH /api/properties/id/reviews``` - edits a review
+   * ```DELETE /api/properties/id/reviews``` - delete a review
+
