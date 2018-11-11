@@ -11,6 +11,6 @@
 * Logged in users can make/edit/cancel a reservation
 ### 5. Spot Search (by location & availability) & Google Maps on search (11/21/2018, 1 day)
 * Users can search for spots and see their info page
-### 6. Reviews
-* Logged in users can leave/edit/delete reviews (11/22/2018, 1 day)
+### 6. Reviews (11/22/2018, 1 day)
+* Logged in users can leave/edit/delete reviews 
 ### 7. Production README
