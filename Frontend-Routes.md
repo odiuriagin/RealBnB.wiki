@@ -1,1 +1,34 @@
 Frontend Routes
+
+* Root
+  * App
+    * NavBar
+    * (Main component)
+    * Footer
+ 
+The following routes, defined in App, will render components between NavBar and Footer.
+
+* **```/```** - Homepage
+  * ```Splash```
+
+* **```/login```** - Log In Form
+  * ```Session Form```
+
+* **```/signup```** - Sign Up Form
+  * ```Session Form```
+
+* **```/properties```** - List of all properties
+  * ```PropertiesIndex```
+    * PropertiesIndexItem
+
+* **```/properties/:propertyId```** - Property Show Page
+  * ```PropertyShow```
+
+* **```/users/:userId/trips```** - User's trips
+  * ```PropertiesIndex```
+     * PropertiesIndexItem
+
+* **```/users/:userId/properties```** - User's properties
+  * ```PropertiesIndex```
+     * PropertiesIndexItem
+
