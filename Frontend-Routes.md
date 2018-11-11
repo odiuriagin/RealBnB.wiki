@@ -3,6 +3,8 @@ Frontend Routes
 * Root
   * App
     * NavBar
+       * SearchBar
+       * NavigationButtons
     * (Main component)
     * Footer
  
