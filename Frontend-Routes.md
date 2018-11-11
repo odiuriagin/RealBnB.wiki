@@ -37,7 +37,7 @@ The following routes, defined in App, will render components between NavBar and 
          * ReviewIndexItem
      * Map
 
-* **```/users/:userId/trips```** - User's trips
+* **```/users/:userId/trips```** - User's trips (bookings)
   * ```PropertiesIndex```
      * PropertiesIndexItem
 
