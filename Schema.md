@@ -23,7 +23,7 @@
 | id   | integer     | not null, primary key     |
 | location     | string       | not null       |
 | description     | string       | not null      |
-| host    | string       | not null      |
+| host_id    | integer       | not null, indexed, foreign_key      |
 | price     | integer       | not null      |
 | longitude     | integer       | not null      |
 | latitude     | integer       | not null      |
@@ -35,6 +35,8 @@
 | created_at     | datetime       | not null       |
 | updated_at     | datetime       | not null     |
 
+* host_id references users
+* index on host_id
 
 ### ```REVIEWS```
 
