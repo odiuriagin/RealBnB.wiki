@@ -41,7 +41,13 @@ The following routes, defined in App, will render components between NavBar and 
   * ```PropertiesIndex```
      * PropertiesIndexItem
 
+* **```/users/:userId/trips/:tripId/edit```** - Edit a trip
+  * ```EditTripForm```
+
 * **```/users/:userId/properties```** - User's properties
   * ```PropertiesIndex```
      * PropertiesIndexItem
+
+* **```/users/:userId/properties/:propertyId/edit```** - Edit a property
+  * ```EditPropertyForm```
 
