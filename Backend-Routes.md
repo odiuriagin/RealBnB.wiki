@@ -18,7 +18,8 @@ Backend Routes
    * ```GET /api/properties``` - returns relevant properties(filtered by data/params)
    * ```GET /api/properties/id``` - returns property
    * ```POST /api/properties``` - creates a property
-   * ```PATCH /api/properties``` - edits a property
+   * ```PATCH /api/properties/id``` - edits a property
+   * ```DELETE /api/properties/id``` - delists a property
 
 ### ```BOOKINGS```
    * ```GET /api/bookings``` - returns relevant bookings(filtered by user)
