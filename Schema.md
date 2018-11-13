@@ -21,7 +21,8 @@
 | column name | data type | details |
 | :---         |     :---:      | :--- |
 | id   | integer     | not null, primary key     |
-| location     | string       | not null       |
+| city     | string       | not null       |
+| address     | string       | not null       |
 | description     | string       | not null      |
 | host_id    | integer       | not null, indexed, foreign_key      |
 | price     | integer       | not null      |
