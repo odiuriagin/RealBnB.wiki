@@ -24,7 +24,9 @@
     properties: {
       1: {
         id: 1,
-        location: "New York, NY",
+        city: "New York",
+        state: "NY"
+        address: "128 W 34th str. apt 4B",
         description: "Sunny two-bedroom apartment",
         host_id: 7,
         price: 150,
@@ -41,7 +43,9 @@
       },
       2: {
         id: 1,
-        location: "New York, NY",
+        city: "New York",
+        state: "NY"
+        address: "344 E 14th Str, apt 2",
         description: "Luxury apartment",
         host_id: 8,
         price: 350,
