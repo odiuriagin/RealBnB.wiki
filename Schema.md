@@ -28,8 +28,8 @@
 | description     | string       | not null      |
 | host_id    | integer       | not null, indexed, foreign_key      |
 | price     | integer       | not null      |
-| longitude     | integer       | not null      |
-| latitude     | integer       | not null      |
+| longitude     | float       | not null      |
+| latitude     | float       | not null      |
 | wifi     | boolean       | not null, default: false      |
 | cable_tv     | boolean       | not null, default: false      |
 | washer     | boolean       | not null, default: false      |
