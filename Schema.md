@@ -23,6 +23,7 @@
 | id   | integer     | not null, primary key     |
 | city     | string       | not null       |
 | state     | string       | not null       |
+| zip     | integer       | not null       |
 | address     | string       | not null       |
 | description     | string       | not null      |
 | host_id    | integer       | not null, indexed, foreign_key      |
