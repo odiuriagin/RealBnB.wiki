@@ -25,7 +25,7 @@
 | state     | string       | not null       |
 | zip     | integer       | not null       |
 | address     | string       | not null       |
-| description     | string       | not null      |
+| description     | text       | not null      |
 | host_id    | integer       | not null, indexed, foreign_key      |
 | price     | integer       | not null      |
 | longitude     | float       | not null      |
