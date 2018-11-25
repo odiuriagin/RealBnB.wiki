@@ -77,15 +77,3 @@
 * index on user_id
 * index on property_id
 
-### ```PHOTOS```
-
-| column name | data type | details |
-| :---         |     :---:      | :--- |
-| id   | integer     | not null, primary key     |
-| property_id     | integer       | not null, indexed, foreign_key      |
-| photo_url    | string       | not null      |
-| caption    | string       | not null      |
-
-* property_id references properties
-* index on property_id
-
